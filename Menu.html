@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+      <style>
+        body {
+            
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            background-image: linear-gradient(rgb(255, 178, 174), rgba(18, 31, 151, 0.6)), url('fundo.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #222;
+        }
+        
+        header, nav, div { text-align: center; }
+        header h1 { margin: 1rem 0; }
+        img { max-width: 100%; height: auto; }
+        nav ul { list-style: none; padding: 0; margin: 1rem 0; display: inline-flex; gap: 95rem; }
+        nav a { text-decoration: none; color: #ffffff; padding: 1rem 1rem; border-radius: 50px; background: rgba(109, 109, 108, 0.6); 
+            transition: ease-in-out 0.3s; }
+        nav a:hover { background: rgb(134, 134, 124); color: #000000; }
+        
+    </style>
+
+<style>
+.Bebidas {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #dfa35f;
+    border-radius: 8px;
+    color: #000000;
+}
+.Bebidas h2 {
+    text-align: center;
+    color: #000000;
+    margin: 0 0 12px 0;
+}
+.Bebidas table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    background: #dfa35f;
+}
+.Bebidas th,
+.Bebidas td {
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+.Bebidas th {
+    background: #dfa35f;
+    color: #000000;
+    font-weight: 600;
+}
+.Bebidas img {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+.Bebidas tbody tr:hover {
+    background: #916141;
+}
+
+</style>
+
+</head>
+<body>
+    <!--Cabeçalho da Página-->
+    <header>
+        <h1>Menu da Grão e Sabor</h1>
+    </header>
+
+    <div class="Bebidas">
+        <h2>Bebidas</h2>
+
+        <table border="3" cellpadding="8" cellspacing="3" style="border-collapse:collapse; width:100%;">
+            <thead>
+                <tr>
+                    <th>Bebida</th>
+                    <th>Imagem</th>
+                    <th>Preço</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Expresso</td>
+                    <td><img src="https://blog.bicafebrasil.com.br/wp-content/uploads/2023/09/Capsulda-de-cafe-expresso.jpg" alt="Expresso"></td>
+                    <td>R$ 4,99</td>
+                </tr>
+                <tr>
+                    <td>Cappuccino</td>
+                    <td><img src="https://prod-app.breville.com/thumbnail/recipe/1726116895/Italian+Capuccino+with+chocolate+1080x1440_1080x1440.jpg" alt="Cappuccino"></td>
+                    <td>R$ 7,99</td>
+                </tr>
+                <tr>
+                    <td>Mocha</td>
+                    <td><img src="https://images.immediate.co.uk/production/volatile/sites/2/2021/11/Mocha-1fc71f7.png?resize=1200%2C630" alt="Mocha"></td>
+                    <td>R$ 15,99</td>
+                </tr>
+                <tr>
+                    <td>Latte</td>
+                    <td><img src="https://cornercoffeestore.com/wp-content/uploads/2020/01/how-to-make-a-latte-at-home.jpg" alt="Latte"></td>
+                    <td>R$ 9,99</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+<style>
+
+.Comidas {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #dfa35f;
+    border-radius: 8px;
+    color: #000000;
+}
+.Comidas h2 {
+    text-align: center;
+    color: #000000;
+    margin: 0 0 12px 0;
+}
+.Comidas table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    background: #dfa35f;
+}
+.Comidas th,
+.Comidas td {
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+.Comidas th {
+    background: #dfa35f;
+    color: #000000;
+    font-weight: 600;
+}
+.Comidas img {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+.Comidas tbody tr:hover {
+    background: #916141;
+}
+</style>
+
+<div class="Comidas">
+    <h2>Comidas</h2>
+
+    <table border="3" cellpadding="8" cellspacing="3" style="border-collapse:collapse; width:100%;">
+        <thead>
+            <tr>
+                <th>Comidas</th>
+                <th>Imagem</th>
+                <th>Preço</th>
+                <th>Recheios</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Pão de Queijo</td>
+                <td><img src="https://melepimenta.com/wp-content/uploads/2022/01/Pao-de-queijo-Baixa-12.jpg.webp" alt="Pão de Queijo"></td>
+                <td>R$ 3,99</td>
+                <td>Presunto e Queijo, Frango com Catupiry, Calabresa</td>
+            </tr>
+            <tr>
+                <td>Pão de Queijo - Pequeno</td>
+                <td><img src="https://cdn.awsli.com.br/2500x2500/2774/2774640/produto/308484449/prod-pdq-hfuzc9burb.png" alt="Pão de Queijo Pequeno"></td>
+                <td>R$ 4,50 p/kg</td>
+                <td>N/D</td>
+            </tr>
+            <tr>
+                <td>Coxinha</td>
+                <td><img src="https://cdn.casaeculinaria.com/wp-content/uploads/2023/05/16114400/Massa-de-coxinha.webp" alt="Coxinha"></td>
+                <td>R$ 7,50</td>
+                <td>Frango, Frango com Catupiry, Calabresa</td>
+            </tr>
+            <tr>
+                <td>Croissant</td>
+                <td><img src="https://guiadacozinha.com.br/wp-content/uploads/2012/01/croissant-de-chocolate.jpg" alt="Croissant"></td>
+                <td>R$ 9,99</td>
+                <td>Presunto e Queijo, Frango com Catupiry, Calabresa, Nutella</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<style>
+.sobremesas {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #dfa35f;
+    border-radius: 8px;
+    color: #000000;
+}
+.sobremesas h2 {
+    text-align: center;
+    color: #000000;
+    margin: 0 0 12px 0;
+}
+.sobremesas table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    background: #dfa35f;
+}
+.sobremesas th,
+.sobremesas td {
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+.sobremesas th {
+    background: #dfa35f;
+    color: #000000;
+    font-weight: 600;
+}
+.sobremesas img {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+.sobremesas tbody tr:hover {
+    background: #916141;
+}
+
+</style>
+
+<div class="sobremesas">
+    <h2>Sobremesas</h2>
+
+    <table border="3" cellpadding="8" cellspacing="3" style="border-collapse:collapse; width:100%;">
+        <thead>
+            <tr>
+                <th>Sobremesas</th>
+                <th>Imagem</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Bolo de Cenoura</td>
+                <td><img src="https://recipesblob.oetker.com.br/assets/11ed1b54a18b427ea8e7f7d141f0a34d/1272x764/bolo_cenoura_horizontal.webp" alt="Bolo de Cenoura"></td>
+                <td>R$ 9,99 / fatia</td>
+            </tr>
+            <tr>
+                <td>Torta de Limão</td>
+                <td><img src="https://www.receiteria.com.br/wp-content/uploads/torta-de-limao-facil-capa.jpeg" alt="Torta de Limão"></td>
+                <td>R$ 15,00 / fatia</td>
+            </tr>
+            <tr>
+                <td>Brownie</td>
+                <td><img src="https://static.itdg.com.br/images/360-240/5d139b703a9df7604abf863a3bd76aa6/252863-shutterstock-1938293728.jpg" alt="Brownie"></td>
+                <td>R$ 10,00 / fatia</td>
+            </tr>
+            <tr>
+                <td>Bolo de Pote</td>
+                <td><img src="https://www.receiteria.com.br/wp-content/uploads/bolo-no-pote.jpeg" alt="Bolo de Pote"></td>
+                <td>R$ 7,50</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!--Menu de Navegação-->
+<nav>
+    <ul>
+        <li><a href="Pág_inicial.html">Início</a></li>
+        <li><a href="Sobre_Nos.html">Sobre Nós</a></li>
+    </ul>
+</nav>
+</body>
+</html>
